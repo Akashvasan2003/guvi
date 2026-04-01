@@ -1,0 +1,6 @@
+{
+  "name": "auth-profile-app",
+  "scripts": {
+    "dev": "npx serve . -l 8080"
+  }
+}

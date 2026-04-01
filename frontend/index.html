@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script>
+    // Already logged in → profile, otherwise → login
+    if (localStorage.getItem("token")) {
+      window.location.replace("profile.html");
+    } else {
+      window.location.replace("login.html");
+    }
+  </script>
+</head>
+</html>
